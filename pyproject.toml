@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-over-box"
+version = "0.2.0"
+description = "NFL data briefs and charts that show where the box score and the record mislead."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["nflreadpy>=0.2.1,<0.3", "polars>=1.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+logos = ["sdvplot>=0.4"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[project.scripts]
+sob = "sob.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

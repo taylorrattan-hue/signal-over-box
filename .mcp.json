@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coaching-tree": {
+      "type": "http",
+      "url": "https://coaching-tree.app/mcp"
+    }
+  }
+}

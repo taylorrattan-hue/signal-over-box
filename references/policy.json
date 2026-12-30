@@ -1,0 +1,24 @@
+{
+  "blocked_domains": [
+    "sports-reference.com",
+    "pro-football-reference.com",
+    "stathead.com",
+    "pff.com",
+    "fantasypointsdata.com",
+    "data.fantasypoints.com",
+    "sumersports.com",
+    "pro.nfl.com"
+  ],
+  "blocked_packages": ["nfl_data_py", "nfl-data-py"],
+  "blocked_loaders": ["load_snap_counts", "load_combine", "load_draft_picks", "load_pfr_advstats"],
+  "chart_sizes": [[1600, 900], [1080, 1080], [1080, 1350]],
+  "max_chart_mb": 5,
+  "brand": "Signal Over Box",
+  "handle": "@Signalocerball",
+  "credits": {
+    "nflverse": "nflverse",
+    "ftn": "FTN Data via nflverse (CC-BY-SA 4.0)",
+    "ngs": "NFL Next Gen Stats via nflverse",
+    "otc": "Over The Cap via nflverse"
+  }
+}

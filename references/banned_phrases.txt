@@ -1,0 +1,22 @@
+# One phrase per line. Matches the start of a word, so "delve" also catches "delves".
+# Lines starting with "re:" are regular expressions.
+
+# AI cliches
+delve
+delving
+landscape
+unpack
+a testament to
+game-changer
+game changer
+in today's NFL
+re: \b(it's|it is|this is|that's) not just\b
+re: \bnot just\b.{1,60}(\u2014|-|,|;)\s*(it's|it is|but)\b
+bottom line:
+in conclusion
+
+# Broadcast cliches
+wanted it more
+established the run
+establish the run
+clutch gene
